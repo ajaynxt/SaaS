@@ -1,0 +1,9 @@
+{
+  "name": "Nexora AI",
+  "short_name": "Nexora",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07101e",
+  "theme_color": "#6f7cff",
+  "description": "AI SaaS and business automation platform concept."
+}
